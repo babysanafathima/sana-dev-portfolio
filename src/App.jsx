@@ -270,6 +270,60 @@ function App() {
             </div>
           </article>
 
+          {/* PROJECT 05 — MARELON */}
+
+          <article className="project-card">
+            <div className="project-number">05 / PROJECT</div>
+
+            <div className="project-preview marelon-preview">
+              <span>MARELON — LUXURY FASHION</span>
+              <h3>MARELON</h3>
+
+              <div className="marelon-preview-content">
+                <div className="marelon-preview-line"></div>
+                <div className="marelon-preview-line short"></div>
+
+                <div className="marelon-preview-products">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+
+            <div className="project-info">
+              <h3>MARELON — Luxury Fashion</h3>
+
+              <p>
+                A modern luxury fashion e-commerce website featuring
+                curated collections, user authentication, product
+                details, wishlist, shopping cart, checkout and
+                order management.
+              </p>
+
+              <div className="tech-stack">
+                <span>React</span>
+                <span>Vite</span>
+                <span>JavaScript</span>
+                <span>CSS3</span>
+                <span>React Router</span>
+                <span>Context API</span>
+                <span>Local Storage</span>
+              </div>
+
+              <div className="project-links">
+                <a
+                  href="https://github.com/babysanafathima/marelon"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+
         </div>
       </section>
 
